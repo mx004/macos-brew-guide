@@ -21,9 +21,8 @@ The guide covers step-by-step fixes for the most common Homebrew problems on App
 Run the doc verification script to ensure all sections and commands are present:
 
 ```bash
-./scripts/verify-docs.sh
-```
+
 
 ## Contributing
 
-If you find an issue with the guide, open a PR against `index.html`.
+If you find an issue with the guide, `index.html`.
